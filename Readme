@@ -1,0 +1,148 @@
+
+
+# 🎬 Movie Analytics Dashboard
+
+A **Streamlit-based interactive dashboard** for analyzing movie data, exploring trends, and extracting meaningful insights from various attributes such as genre, ratings, box office performance, and more.
+
+---
+
+## 📌 Project Overview
+
+This project focuses on building a **data-driven movie analytics dashboard** using:
+
+* **Python**
+* **Pandas** for data processing
+* **Plotly** for interactive visualizations
+* **Streamlit** for building the web app
+
+The dashboard allows users to **filter, explore, and analyze** movie data dynamically.
+
+---
+
+## 🎯 Objectives
+
+* Provide an interactive interface to explore movie datasets
+* Analyze trends across genres, countries, and years
+* Identify top-performing movies and patterns
+* Understand relationships between runtime and ratings
+
+---
+
+## 📂 Dataset Features
+
+The dataset includes the following columns:
+
+* `Movie_ID` – Unique movie identifier
+* `Title` – Movie name
+* `Genre` – Movie category (Action, Drama, etc.)
+* `Release_Year` – Year of release
+* `Director` – Movie director
+* `Cast_Lead` – Lead actor
+* `IMDB_Rating` – Rating score
+* `Box_Office_USD` – Revenue generated
+* `Runtime_mins` – Duration of movie
+* `Language` – Language of the movie
+* `Country` – Country of production
+
+---
+
+## ⚙️ Features of the Dashboard
+
+### 🔍 Interactive Filters
+
+* Genre selection
+* Country selection
+* Release year range slider
+
+These filters allow users to dynamically customize the analysis.
+
+---
+
+### 📊 Key Performance Indicators (KPIs)
+
+* 🎥 Total Movies
+* ⭐ Average IMDB Rating
+* 💰 Total Box Office Revenue
+* ⏱️ Average Runtime
+
+These metrics give a quick summary of the dataset.
+
+---
+
+### 📈 Visualizations
+
+#### 1. 🎭 Movies by Genre
+
+* Displays the number of movies in each genre
+* Helps understand genre popularity
+
+#### 2. ⭐ Average IMDB Rating by Genre
+
+* Shows quality comparison across genres
+
+#### 3. 💰 Top 10 Highest Grossing Movies
+
+* Identifies top revenue-generating movies
+
+#### 4. 🌍 Movies by Country
+
+* Treemap visualization showing country contribution
+
+#### 5. 🎥 Runtime vs IMDB Rating
+
+* Scatter plot to analyze correlation
+* Helps answer: *Does longer runtime mean better ratings?*
+
+---
+
+## 🧹 Data Preprocessing
+
+* Removed extra spaces using `.str.strip()`
+* Converted columns to numeric format using `pd.to_numeric()`
+* Handled invalid values using `errors='coerce'`
+
+This ensures clean and reliable data for analysis.
+
+---
+
+## 🚀 How to Run the Project
+
+### 1. Install Dependencies
+
+```bash
+pip install pandas streamlit plotly openpyxl
+```
+
+### 2. Run the App
+
+```bash
+streamlit run app.py
+```
+
+---
+
+## 🧠 Key Insights You Can Derive
+
+* Which genres are most popular
+* Which genres have higher ratings
+* Top revenue-generating movies
+* Country-wise movie distribution
+* Relationship between runtime and ratings
+
+---
+
+## 💡 Future Improvements
+
+* Add machine learning for rating prediction
+* Movie recommendation system
+* Director and actor performance analysis
+* Time-series analysis of movie trends
+* Advanced statistical insights (correlation, regression)
+
+---
+
+## 📌 Conclusion
+
+This project demonstrates how **data visualization + interactivity** can transform raw movie data into **actionable insights**. It is a strong example of applying data analytics concepts in a real-world scenario.
+
+
